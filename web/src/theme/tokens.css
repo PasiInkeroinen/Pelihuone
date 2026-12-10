@@ -1,0 +1,229 @@
+/*
+ * Design-tokenit Stitch-mallista "Pelihuone (Xamk) — Design System" (web/design/design-system.md).
+ * Xamkin värit ovat vain tässä tiedostossa (ADR 0006, havainnot.md). Komponentit käyttävät vain tokeneita (bg-surface, text-primary).
+ */
+@import "tailwindcss";
+@import "./fonts.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Oletuspaletti pois: heksakoodit ja Tailwindin omat värit eivät ole käytettävissä komponenteissa. */
+@theme {
+    --color-*: initial;
+    --font-*: initial;
+
+    --font-display: "Montserrat", system-ui, sans-serif;
+    --font-title: "Montserrat", system-ui, sans-serif;
+    --font-body: "Commissioner", system-ui, sans-serif;
+    --font-label: "Commissioner", system-ui, sans-serif;
+    --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+    --text-display-lg: 36px;
+    --text-display-lg--line-height: 44px;
+    --text-display-lg--letter-spacing: -0.5px;
+    --text-display-lg--font-weight: 700;
+    --text-display-sm: 28px;
+    --text-display-sm--line-height: 34px;
+    --text-display-sm--letter-spacing: -0.25px;
+    --text-display-sm--font-weight: 700;
+    --text-headline-lg: 24px;
+    --text-headline-lg--line-height: 30px;
+    --text-headline-lg--letter-spacing: -0.2px;
+    --text-headline-lg--font-weight: 700;
+    --text-headline-md: 18px;
+    --text-headline-md--line-height: 24px;
+    --text-headline-md--letter-spacing: -0.1px;
+    --text-headline-md--font-weight: 600;
+    --text-title-md: 16px;
+    --text-title-md--line-height: 22px;
+    --text-title-md--font-weight: 600;
+    --text-body-lg: 16px;
+    --text-body-lg--line-height: 24px;
+    --text-body-md: 14px;
+    --text-body-md--line-height: 21px;
+    --text-label-lg: 14px;
+    --text-label-lg--line-height: 20px;
+    --text-label-lg--letter-spacing: 0.1px;
+    --text-label-lg--font-weight: 600;
+    --text-label-sm: 12px;
+    --text-label-sm--line-height: 16px;
+    --text-label-sm--letter-spacing: 0.2px;
+    --text-label-sm--font-weight: 600;
+    --text-mono-md: 14px;
+    --text-mono-md--line-height: 20px;
+    --text-mono-md--font-weight: 600;
+
+    --radius-sm: 4px;
+    --radius-base: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section: 40px;
+    --spacing-page: 16px;
+    --spacing-sidebar: 240px;
+
+    --ease-state: ease-out;
+    --ease-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Värit muuttujina: sama luokka vaihtaa sävyä teeman mukaan (vaalea, tumma). */
+@theme inline {
+    --color-accent: var(--accent);
+    --color-primary: var(--primary);
+    --color-on-primary: var(--on-primary);
+    --color-primary-container: var(--primary-container);
+    --color-on-primary-container: var(--on-primary-container);
+    --color-secondary: var(--secondary);
+    --color-on-secondary: var(--on-secondary);
+    --color-secondary-container: var(--secondary-container);
+    --color-on-secondary-container: var(--on-secondary-container);
+    --color-tertiary-container: var(--tertiary-container);
+    --color-on-tertiary-container: var(--on-tertiary-container);
+    --color-surface: var(--surface);
+    --color-surface-muted: var(--surface-muted);
+    --color-surface-lowest: var(--surface-container-lowest);
+    --color-surface-low: var(--surface-container-low);
+    --color-surface-container: var(--surface-container);
+    --color-surface-high: var(--surface-container-high);
+    --color-on-surface: var(--on-surface);
+    --color-on-surface-muted: var(--on-surface-muted);
+    --color-outline: var(--outline);
+    --color-outline-variant: var(--outline-variant);
+    --color-free: var(--free);
+    --color-on-free: var(--on-free);
+    --color-free-container: var(--free-container);
+    --color-on-free-container: var(--on-free-container);
+    --color-busy: var(--busy);
+    --color-on-busy: var(--on-busy);
+    --color-busy-container: var(--busy-container);
+    --color-on-busy-container: var(--on-busy-container);
+    --color-maintenance: var(--maintenance);
+    --color-on-maintenance: var(--on-maintenance);
+    --color-maintenance-container: var(--maintenance-container);
+    --color-on-maintenance-container: var(--on-maintenance-container);
+    --color-danger: var(--danger);
+    --color-on-danger: var(--on-danger);
+    --color-danger-container: var(--danger-container);
+    --color-on-danger-container: var(--on-danger-container);
+}
+
+:root {
+    color-scheme: light;
+    --accent: #fdb92a;
+    --primary: #000000;
+    --on-primary: #ffffff;
+    --primary-container: #1f1f23;
+    --on-primary-container: #fdb92a;
+    --secondary: #5c4100;
+    --on-secondary: #ffffff;
+    --secondary-container: #ffe8b3;
+    --on-secondary-container: #1a1200;
+    --tertiary-container: #fdb92a;
+    --on-tertiary-container: #000000;
+    --surface: #fafafa;
+    --surface-muted: #f0f0f2;
+    --surface-container-lowest: #ffffff;
+    --surface-container-low: #f5f5f7;
+    --surface-container: #eeeef0;
+    --surface-container-high: #e5e5e8;
+    --on-surface: #000000;
+    --on-surface-muted: #4a4a52;
+    --outline: #6e6e77;
+    --outline-variant: #d0d0d6;
+    --free: #146c2e;
+    --on-free: #ffffff;
+    --free-container: #d8f5e0;
+    --on-free-container: #0a3d19;
+    --busy: #93000a;
+    --on-busy: #ffffff;
+    --busy-container: #ffdad6;
+    --on-busy-container: #410002;
+    --maintenance: #7a4f00;
+    --on-maintenance: #ffffff;
+    --maintenance-container: #ffe8c2;
+    --on-maintenance-container: #3b2400;
+    --danger: #ba1a1a;
+    --on-danger: #ffffff;
+    --danger-container: #ffdad6;
+    --on-danger-container: #410002;
+}
+
+.dark {
+    color-scheme: dark;
+    --primary: #fdb92a;
+    --on-primary: #000000;
+    --primary-container: #e0a01b;
+    --on-primary-container: #000000;
+    --secondary: #ffe8b3;
+    --on-secondary: #1a1200;
+    --secondary-container: #3d2b00;
+    --on-secondary-container: #ffe8b3;
+    --tertiary-container: #4d3600;
+    --on-tertiary-container: #ffe8b3;
+    --surface: #121214;
+    --surface-muted: #1c1c1f;
+    --surface-container-lowest: #0d0d0f;
+    --surface-container-low: #18181b;
+    --surface-container: #1e1e22;
+    --surface-container-high: #27272c;
+    --on-surface: #f2f2f5;
+    --on-surface-muted: #c4c4cc;
+    --outline: #8e8e98;
+    --outline-variant: #383840;
+    --free: #7bda94;
+    --on-free: #003914;
+    --free-container: #0f5223;
+    --on-free-container: #d8f5e0;
+    --busy: #ffb4ab;
+    --on-busy: #690005;
+    --busy-container: #7a1116;
+    --on-busy-container: #ffdad6;
+    --maintenance: #f5c065;
+    --on-maintenance: #452b00;
+    --maintenance-container: #5e3c00;
+    --on-maintenance-container: #ffe8c2;
+    --danger: #ffb4ab;
+    --on-danger: #690005;
+    --danger-container: #93000a;
+    --on-danger-container: #ffdad6;
+}
+
+@layer base {
+    html {
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        @apply bg-surface font-body text-body-md text-on-surface antialiased;
+        font-variant-numeric: tabular-nums;
+    }
+
+    :focus-visible {
+        @apply outline-2 outline-offset-2 outline-primary;
+    }
+}
+
+@utility icon {
+    font-family: "Material Symbols Outlined";
+    font-weight: normal;
+    font-style: normal;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    direction: ltr;
+    font-feature-settings: "liga";
+    -webkit-font-smoothing: antialiased;
+    font-variation-settings: "FILL" 0;
+}
+
+@utility icon-filled {
+    font-variation-settings: "FILL" 1;
+}

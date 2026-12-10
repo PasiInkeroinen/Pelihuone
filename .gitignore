@@ -1,0 +1,23 @@
+# Käännös
+bin/
+obj/
+TestResults/
+
+# Editorit
+.vs/
+.idea/
+*.user
+*.suo
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Paikalliset asetukset ja salaisuudet
+appsettings.*.local.json
+sahkopostit/
+
+# Käyttöliittymä
+web/node_modules/
+src/Pelihuone.Api/wwwroot/

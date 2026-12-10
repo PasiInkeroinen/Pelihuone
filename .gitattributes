@@ -1,0 +1,11 @@
+# Rivinvaihdot kuten .editorconfig: tekstitiedostot CRLF:nä työkansiossa, LF:nä repossa.
+* text=auto eol=crlf
+
+# Binaarit
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary

@@ -1,0 +1,5 @@
+node_modules
+design
+public/fonts
+src/api/schema.ts
+package-lock.json

@@ -1,0 +1,201 @@
+<!DOCTYPE html><html lang="fi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pelihuone — Vikailmoitus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="be5f867c031427b8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FDB92A',
+        'xamk-keltainen': '#FDB92A',
+        'xamk-musta': '#000000',
+        'xamk-turkoosi': '#1DBED0',
+        'xamk-violetti': '#595CA9',
+        'xamk-pinkki': '#F16280',
+        'xamk-vihrea': '#A6CE39',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F1F23',
+        'light-on-primary-container': '#FDB92A',
+        'light-secondary': '#5C4100',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFE8B3',
+        'light-on-secondary-container': '#1A1200',
+        'light-tertiary': '#7A5500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FDB92A',
+        'light-on-tertiary-container': '#000000',
+        'light-surface': '#FAFAFA',
+        'light-surface-muted': '#F0F0F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F5F7',
+        'light-surface-container': '#EEEEF0',
+        'light-surface-container-high': '#E5E5E8',
+        'light-on-surface': '#000000',
+        'light-on-surface-muted': '#4A4A52',
+        'light-outline': '#6E6E77',
+        'light-outline-variant': '#D0D0D6',
+        'light-free': '#146C2E',
+        'light-on-free': '#FFFFFF',
+        'light-free-container': '#D8F5E0',
+        'light-on-free-container': '#0A3D19',
+        'light-busy': '#93000A',
+        'light-on-busy': '#FFFFFF',
+        'light-busy-container': '#FFDAD6',
+        'light-on-busy-container': '#410002',
+        'light-maintenance': '#7A4F00',
+        'light-on-maintenance': '#FFFFFF',
+        'light-maintenance-container': '#FFE8C2',
+        'light-on-maintenance-container': '#3B2400',
+        'light-danger': '#BA1A1A',
+        'light-on-danger': '#FFFFFF',
+        'light-danger-container': '#FFDAD6',
+        'light-on-danger-container': '#410002',
+        'dark-primary': '#FDB92A',
+        'dark-on-primary': '#000000',
+        'dark-primary-container': '#E0A01B',
+        'dark-on-primary-container': '#000000',
+        'dark-secondary': '#FFE8B3',
+        'dark-on-secondary': '#1A1200',
+        'dark-secondary-container': '#3D2B00',
+        'dark-on-secondary-container': '#FFE8B3',
+        'dark-tertiary': '#FDB92A',
+        'dark-on-tertiary': '#000000',
+        'dark-tertiary-container': '#4D3600',
+        'dark-on-tertiary-container': '#FFE8B3',
+        'dark-surface': '#121214',
+        'dark-surface-muted': '#1C1C1F',
+        'dark-surface-container-lowest': '#0D0D0F',
+        'dark-surface-container-low': '#18181B',
+        'dark-surface-container': '#1E1E22',
+        'dark-surface-container-high': '#27272C',
+        'dark-on-surface': '#F2F2F5',
+        'dark-on-surface-muted': '#C4C4CC',
+        'dark-outline': '#8E8E98',
+        'dark-outline-variant': '#383840',
+        'dark-free': '#7BDA94',
+        'dark-on-free': '#003914',
+        'dark-free-container': '#0F5223',
+        'dark-on-free-container': '#D8F5E0',
+        'dark-busy': '#FFB4AB',
+        'dark-on-busy': '#690005',
+        'dark-busy-container': '#7A1116',
+        'dark-on-busy-container': '#FFDAD6',
+        'dark-maintenance': '#F5C065',
+        'dark-on-maintenance': '#452B00',
+        'dark-maintenance-container': '#5E3C00',
+        'dark-on-maintenance-container': '#FFE8C2',
+        'dark-danger': '#FFB4AB',
+        'dark-on-danger': '#690005',
+        'dark-danger-container': '#93000A',
+        'dark-on-danger-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;family=Montserrat:wght@600;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-20 flex items-center justify-between px-page-margin py-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg">Vikailmoitus</h1>
+      <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Vaihda teema" class="inline-flex items-center justify-center w-11 h-11 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest"><span id="theme-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span></button>
+    </header>
+
+    <main class="flex-1 max-w-md w-full mx-auto px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+      <!-- Success Message -->
+      <div id="success-toast" role="status" class="flex items-center gap-gutter-sm p-gutter-md rounded-md border border-light-free dark:border-dark-free bg-light-free-container text-light-on-free-container dark:bg-dark-free-container dark:text-dark-on-free-container">
+        <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">check_circle</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md">Kiitos! Admin näkee ilmoituksen.</span>
+      </div>
+
+      <section class="p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="fault-station" data-design-text-token="label-lg" class="font-label text-label-lg">Pelipiste</label>
+          <select id="fault-station" class="min-h-[44px] px-gutter-sm rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-body text-body-md">
+            <option>PC-1</option>
+            <option>PC-2</option>
+            <option>PC-3</option>
+            <option>PC-4</option>
+            <option selected>PC-5</option>
+            <option>PC-6</option>
+            <option>PS5</option>
+            <option>Switch</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="fault-desc" data-design-text-token="label-lg" class="font-label text-label-lg">Kuvaus viasta</label>
+          <textarea id="fault-desc" rows="4" placeholder="Kuvaa ongelma lyhyesti (esim. kuulokkeiden mikrofoni ei toimi)" class="p-gutter-sm rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-body text-body-md"></textarea>
+        </div>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Lähetä</span>
+        </button>
+      </section>
+    </main>
+  </div>
+  <script>(function(){var r=document.documentElement,b=document.getElementById('theme-toggle'),i=document.getElementById('theme-icon');if(b&&i)b.addEventListener('click',function(){i.textContent=r.classList.toggle('dark')?'light_mode':'dark_mode';});})();</script>
+
+
+</body></html>

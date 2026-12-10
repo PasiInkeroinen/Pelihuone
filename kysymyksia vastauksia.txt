@@ -1,0 +1,20 @@
+-varauksien tulee noudattaa kampuksen aukioloaikoja
+-varauksen kesto min30, max 4h /vrk  yksi varaus
+-tietokoneita 6kpl, konsoleita 1kpl Nintendo switch, 1kpl ps5, yksi tv
+-tarvitaan admin
+-jonkinlainen ilmoitus hajonneesta laitteesta tulee olla mahdollinen tehdä
+-pitää olla ilmoitusjärjestelmä, esim jos admin luo "turnauksen" niin kaikille tulee ilmoitus.
+-ui  värimaailma xamkin väreillä, light-dark, fin-eng kielet
+-web ja mobiilinäkymät molemmat vaaditaan
+-ainakin 3käyttäjäroolia
+
+-tarve tietää mitä pelejä voi pelata esim omalla steam tilillä kirj, voiko laajentaa esim bnet
+-pelitilan säännöt kerrottava
+-kuvat, mistä tila löytyy, millainen on (kuva tilasta), pohjapiirustus koneiden sijoituksista
+-discord linkki sivulle
+- adminille statistiikka käyttöasteesta dashboardille
+-toivelista sivulle, esim mitä pelejä käyttäjät haluavat.
+
+
+
+TEE TEHTÄVÄT 01,02,03 domainiin saakka

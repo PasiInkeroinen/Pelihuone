@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="fi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pelihuone — Tiedotteet ja tapahtumat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="be5f867c031427b8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FDB92A',
+        'xamk-keltainen': '#FDB92A',
+        'xamk-musta': '#000000',
+        'xamk-turkoosi': '#1DBED0',
+        'xamk-violetti': '#595CA9',
+        'xamk-pinkki': '#F16280',
+        'xamk-vihrea': '#A6CE39',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F1F23',
+        'light-on-primary-container': '#FDB92A',
+        'light-secondary': '#5C4100',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFE8B3',
+        'light-on-secondary-container': '#1A1200',
+        'light-tertiary': '#7A5500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FDB92A',
+        'light-on-tertiary-container': '#000000',
+        'light-surface': '#FAFAFA',
+        'light-surface-muted': '#F0F0F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F5F7',
+        'light-surface-container': '#EEEEF0',
+        'light-surface-container-high': '#E5E5E8',
+        'light-on-surface': '#000000',
+        'light-on-surface-muted': '#4A4A52',
+        'light-outline': '#6E6E77',
+        'light-outline-variant': '#D0D0D6',
+        'light-free': '#146C2E',
+        'light-on-free': '#FFFFFF',
+        'light-free-container': '#D8F5E0',
+        'light-on-free-container': '#0A3D19',
+        'light-busy': '#93000A',
+        'light-on-busy': '#FFFFFF',
+        'light-busy-container': '#FFDAD6',
+        'light-on-busy-container': '#410002',
+        'light-maintenance': '#7A4F00',
+        'light-on-maintenance': '#FFFFFF',
+        'light-maintenance-container': '#FFE8C2',
+        'light-on-maintenance-container': '#3B2400',
+        'light-danger': '#BA1A1A',
+        'light-on-danger': '#FFFFFF',
+        'light-danger-container': '#FFDAD6',
+        'light-on-danger-container': '#410002',
+        'dark-primary': '#FDB92A',
+        'dark-on-primary': '#000000',
+        'dark-primary-container': '#E0A01B',
+        'dark-on-primary-container': '#000000',
+        'dark-secondary': '#FFE8B3',
+        'dark-on-secondary': '#1A1200',
+        'dark-secondary-container': '#3D2B00',
+        'dark-on-secondary-container': '#FFE8B3',
+        'dark-tertiary': '#FDB92A',
+        'dark-on-tertiary': '#000000',
+        'dark-tertiary-container': '#4D3600',
+        'dark-on-tertiary-container': '#FFE8B3',
+        'dark-surface': '#121214',
+        'dark-surface-muted': '#1C1C1F',
+        'dark-surface-container-lowest': '#0D0D0F',
+        'dark-surface-container-low': '#18181B',
+        'dark-surface-container': '#1E1E22',
+        'dark-surface-container-high': '#27272C',
+        'dark-on-surface': '#F2F2F5',
+        'dark-on-surface-muted': '#C4C4CC',
+        'dark-outline': '#8E8E98',
+        'dark-outline-variant': '#383840',
+        'dark-free': '#7BDA94',
+        'dark-on-free': '#003914',
+        'dark-free-container': '#0F5223',
+        'dark-on-free-container': '#D8F5E0',
+        'dark-busy': '#FFB4AB',
+        'dark-on-busy': '#690005',
+        'dark-busy-container': '#7A1116',
+        'dark-on-busy-container': '#FFDAD6',
+        'dark-maintenance': '#F5C065',
+        'dark-on-maintenance': '#452B00',
+        'dark-maintenance-container': '#5E3C00',
+        'dark-on-maintenance-container': '#FFE8C2',
+        'dark-danger': '#FFB4AB',
+        'dark-on-danger': '#690005',
+        'dark-danger-container': '#93000A',
+        'dark-on-danger-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;family=Montserrat:wght@600;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+    <aside class="hidden lg:flex w-60 shrink-0 min-h-screen flex-col justify-between border-r border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest p-gutter-md">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">sports_esports</span></span>
+          <div><span data-design-text-token="title-md" class="font-title text-title-md block">Pelihuone</span><span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted dark:text-dark-on-surface-muted block">Xamk-kampus</span></div>
+        </div>
+        <nav aria-label="Päävalikko" class="flex flex-col gap-gutter-xs">
+          <a href="#nyt" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-sm py-gutter-xs rounded text-light-on-surface-muted dark:text-dark-on-surface-muted"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">bolt</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Nyt</span></a>
+          <a href="#paiva" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-sm py-gutter-xs rounded text-light-on-surface-muted dark:text-dark-on-surface-muted"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_today</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Päivä</span></a>
+          <a href="#kartta" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-sm py-gutter-xs rounded text-light-on-surface-muted dark:text-dark-on-surface-muted"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">map</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Kartta</span></a>
+          <a href="#omat" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-sm py-gutter-xs rounded text-light-on-surface-muted dark:text-dark-on-surface-muted"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">bookmark</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Omat</span></a>
+          <a href="#tiedotteet" aria-current="page" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">campaign</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Tiedotteet</span></a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 flex items-center justify-between gap-gutter-md px-page-margin lg:px-gutter-xl py-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg">Tiedotteet ja tapahtumat</h1>
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Vaihda teema" class="inline-flex items-center justify-center w-11 h-11 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest"><span id="theme-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span></button>
+      </header>
+
+      <main class="flex-1 max-w-5xl w-full mx-auto px-page-margin lg:px-gutter-xl py-gutter-lg grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+        <section class="flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md">Tiedotteet</h2>
+          <div class="flex flex-col gap-gutter-sm">
+            <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between"><h3 data-design-text-token="title-md" class="font-title text-title-md">PC-5 näytönohjaimen huolto</h3><span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted dark:text-dark-on-surface-muted tabular-nums">7.12.2026</span></div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted dark:text-dark-on-surface-muted">Piste PC-5 on poissa käytöstä päivityksen vuoksi arviolta klo 15.00 asti.</p>
+            </article>
+            <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between"><h3 data-design-text-token="title-md" class="font-title text-title-md">Uudet ohjaimet PS5:lle</h3><span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted dark:text-dark-on-surface-muted tabular-nums">4.12.2026</span></div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted dark:text-dark-on-surface-muted">Pelihuoneeseen on lisätty kaksi uutta DualSense-ohjainta.</p>
+            </article>
+            <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between"><h3 data-design-text-token="title-md" class="font-title text-title-md">Joululoman aukioloajat</h3><span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted dark:text-dark-on-surface-muted tabular-nums">28.11.2026</span></div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted dark:text-dark-on-surface-muted">Pelihuone on suljettu 23.12.–1.1. kampuksen sulun ajan.</p>
+            </article>
+          </div>
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="self-start min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Näytä lisää</span>
+          </button>
+        </section>
+
+        <section class="flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md">Tapahtumat</h2>
+          <div class="flex flex-col gap-gutter-sm">
+            <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm"><h3 data-design-text-token="title-md" class="font-title text-title-md">Kampuksen Mario Kart -ilta</h3><span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container dark:bg-dark-tertiary-container dark:text-dark-on-tertiary-container tabular-nums">12.12. 14.00–16.00</span></div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted dark:text-dark-on-surface-muted">Koko huone varattu turnaukselle. Tervetuloa seuraamaan tai pelaamaan.</p>
+            </article>
+            <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm"><h3 data-design-text-token="title-md" class="font-title text-title-md">CS2-opiskelijaturnaus</h3><span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-muted dark:bg-dark-surface-container dark:text-dark-on-surface-muted tabular-nums">18.12. 12.00–16.00</span></div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted dark:text-dark-on-surface-muted">Joukkueiden ilmoittautuminen päättyy 16.12. Discordissa.</p>
+            </article>
+          </div>
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="self-start min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Näytä lisää</span>
+          </button>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script>(function(){var r=document.documentElement,b=document.getElementById('theme-toggle'),i=document.getElementById('theme-icon');if(b&&i)b.addEventListener('click',function(){i.textContent=r.classList.toggle('dark')?'light_mode':'dark_mode';});})();</script>
+
+
+</body></html>
